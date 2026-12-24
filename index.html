@@ -288,7 +288,7 @@ footer a{color:var(--texto2)}
 
 <script>
 // ===== Ajuste aqui =====
-var WHATSAPP = '';            // só números, com DDI e DDD. Ex.: '5541999998888'
+var WHATSAPP = '5531984844444';            // só números, com DDI e DDD. Ex.: '5541999998888'
 var EMAIL = 'jpbrugnara@gmail.com';
 var PRECOS = { essencial: '', producao: '' };   // ex.: 'R$ 99'
 // =======================
@@ -298,7 +298,12 @@ var link = WHATSAPP ? 'https://wa.me/' + WHATSAPP + '?text=' + msg
 document.querySelectorAll('.js-teste').forEach(function (a) { a.href = link; if (WHATSAPP) { a.target = '_blank'; a.rel = 'noopener'; } });
 if (!WHATSAPP) { var z = document.querySelector('.zap'); if (z) z.style.display = 'none'; }
 document.querySelectorAll('.js-email').forEach(function (a) { a.href = 'mailto:' + EMAIL; });
-Object.keys(PRECOS).forEach(function (k) { if (PRECOS[k]) document.querySelectorAll('[data-preco="' + k + '"]').forEach(function (e) { e.textContent = PRECOS[k]; }); });
+Object.keys(PRECOS).forEach(function (k) {
+  document.querySelectorAll('[data-preco="' + k + '"]').forEach(function (e) {
+    if (PRECOS[k]) e.textContent = PRECOS[k];
+    else { e.textContent = 'Consulte'; var m = e.parentNode.querySelector('small'); if (m) m.style.display = 'none'; }
+  });
+});
 document.getElementById('ano').textContent = new Date().getFullYear();
 </script>
 </body>
