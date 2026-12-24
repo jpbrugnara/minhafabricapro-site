@@ -221,7 +221,7 @@ footer a{color:var(--texto2)}
 <section id="planos">
   <div class="c">
     <h2>Planos simples</h2>
-    <p class="sub">Todas as funções em todos os planos. O que muda é o tamanho da operação.</p>
+    <p class="sub">Escolha pelo tamanho da sua operação.</p>
     <div class="planos">
       <div class="plano">
         <h3>Essencial</h3>
@@ -231,7 +231,7 @@ footer a{color:var(--texto2)}
         <a class="btn btn-s js-teste" href="#">Testar grátis</a>
       </div>
       <div class="plano pop">
-        <h3>Produção</h3>
+        <h3>Pro <span style="color:var(--texto2);font-weight:600">· Completo</span></h3>
         <p class="sub" style="margin:0">Fábrica ou cozinha central que abastece várias lojas.</p>
         <div class="preco"><span data-preco="producao">R$ —</span> <small>/mês</small></div>
         <ul><li>1 local de produção</li><li>Até 6 lojas</li><li>Até 15 usuários</li></ul>
@@ -290,7 +290,7 @@ footer a{color:var(--texto2)}
 // ===== Ajuste aqui =====
 var WHATSAPP = '5531984844444';            // só números, com DDI e DDD. Ex.: '5541999998888'
 var EMAIL = 'jpbrugnara@gmail.com';
-var PRECOS = { essencial: '', producao: '' };   // ex.: 'R$ 99'
+var PRECOS = { essencial: 'R$ 49,90', producao: 'R$ 119,90' };
 // =======================
 var msg = encodeURIComponent('Olá! Quero testar o Minha Fábrica Pro por 30 dias.');
 var link = WHATSAPP ? 'https://wa.me/' + WHATSAPP + '?text=' + msg
