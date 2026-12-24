@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C4522F"/><stop offset="1" stop-color="#9E3A22"/></linearGradient></defs>
+  <rect width="1024" height="1024" fill="url(#g)"/>
+  <!-- fábrica: chaminé + telhado em serra -->
+  <path fill="#FFF7F2" d="M212 780 V420 L372 330 V420 L532 330 V420 L692 330 V420 L812 352 V780 Z"/>
+  <rect x="236" y="196" width="88" height="200" rx="10" fill="#FFF7F2"/>
+  <!-- código de barras na fachada -->
+  <g fill="#B5462C">
+    <rect x="300" y="520" width="22" height="190"/><rect x="340" y="520" width="10" height="190"/><rect x="366" y="520" width="30" height="190"/>
+    <rect x="414" y="520" width="12" height="190"/><rect x="442" y="520" width="22" height="190"/><rect x="482" y="520" width="10" height="190"/>
+    <rect x="508" y="520" width="34" height="190"/><rect x="560" y="520" width="12" height="190"/><rect x="590" y="520" width="22" height="190"/>
+    <rect x="630" y="520" width="10" height="190"/><rect x="656" y="520" width="28" height="190"/><rect x="700" y="520" width="12" height="190"/>
+  </g>
+  <!-- fumaça -->
+  <circle cx="300" cy="150" r="34" fill="#FFF7F2" opacity=".55"/><circle cx="356" cy="112" r="24" fill="#FFF7F2" opacity=".4"/>
+</svg>
