@@ -126,6 +126,14 @@ footer .c{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;ali
 footer a{color:var(--texto2)}
 .zap{position:fixed;right:18px;bottom:18px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
 .zap svg{width:32px;height:32px;fill:#fff}
+/* lojas de apps */
+.lojas{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.lojas.centro{justify-content:center;margin-top:28px}
+.loja{display:inline-flex;align-items:center;gap:10px;background:#111;color:#fff;text-decoration:none;border-radius:10px;padding:8px 16px 8px 12px;min-width:150px;line-height:1.1;font-weight:700;font-size:17px}
+.loja:hover{background:#333}
+.loja svg{width:24px;height:24px;fill:#fff;flex:none}
+.loja small{display:block;font-size:11px;font-weight:500;opacity:.85}
+.celular{background:var(--card);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
 </style>
 </head>
 <body>
@@ -154,6 +162,10 @@ footer a{color:var(--texto2)}
         <a class="btn btn-s" href="#funcoes">Ver o que ele faz</a>
       </div>
       <div class="garantias"><span>Sem cartão de crédito</span><span>Ajudamos a configurar</span><span>Cancele quando quiser</span></div>
+      <div class="lojas">
+        <a class="loja" href="https://apps.apple.com/br/app/minha-f%C3%A1brica-pro/id6830848707" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.7.9-.8 0-2-.9-3.2-.9-1.7 0-3.2 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-1-2.4-3.6zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg><span><small>Baixar na</small>App Store</span></a>
+        <a class="loja" href="https://play.google.com/store/apps/details?id=com.jpbrugnara.saidafabrica" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.6-9.7-9.6-9.7zm10.6 10.7 2.9 2.9-11.4 6.5 8.5-9.4zm0-2L5.7 1.6 17.1 8.1l-2.9 2.9zm4.1-2.2 3.2 1.8c.9.5.9 1.4 0 1.9l-3.2 1.8-3.1-3.1 3.1-2.4z"/></svg><span><small>Disponível no</small>Google Play</span></a>
+      </div>
     </div>
     <div class="vitrine" aria-label="Exemplos de etiquetas impressas pelo app">
       <img class="e1" src="img/etq-pao.png" alt="Etiqueta de pão de queijo com validade, fabricação, conservação, preço e código de barras">
@@ -204,7 +216,26 @@ footer a{color:var(--texto2)}
       <div class="func"><div class="i">💰</div><h3>Fechamento das lojas</h3><p>Relatório do período com o que cada loja recebeu e o valor a cobrar, pronto para mandar em PDF.</p></div>
       <div class="func"><div class="i">👥</div><h3>Equipe com permissões</h3><p>Cada pessoa com seu usuário e só o acesso que precisa: produção, estoque, loja ou administração.</p></div>
     </div>
-    <p class="todas">Funciona no celular, no tablet e no computador (Android, iPhone e navegador).</p>
+    <p class="todas">Funciona no celular, no tablet e no computador (Android, iPhone e navegador). <a href="#celular">Veja como funciona pelo celular</a>.</p>
+  </div>
+</section>
+
+<section id="celular" class="celular">
+  <div class="c">
+    <h2>A fábrica inteira na palma da mão</h2>
+    <p class="sub">Baixe o app no celular de cada pessoa da equipe e faça tudo por ele, sem ficar preso ao computador. Na loja, na câmara fria ou na linha de produção.</p>
+    <div class="grid g3" style="margin-top:24px">
+      <div class="func"><div class="i">🏷️</div><h3>Imprime do celular</h3><p>Escolhe o produto, toca em imprimir e a etiqueta sai na impressora. Ninguém precisa ir até o computador.</p></div>
+      <div class="func"><div class="i">📷</div><h3>Câmera vira leitor</h3><p>Separe remessas e confira o recebimento lendo o código de barras com a câmera do próprio celular.</p></div>
+      <div class="func"><div class="i">✍️</div><h3>Assinatura com o dedo</h3><p>Quem recebe confere e assina na tela. O comprovante em PDF fica guardado com data e hora.</p></div>
+      <div class="func"><div class="i">🔔</div><h3>Avisos no celular</h3><p>Diferença na conferência, pedido de produto ou validade vencendo: o responsável recebe na hora.</p></div>
+      <div class="func"><div class="i">📦</div><h3>Estoque e contagem</h3><p>Conte o estoque andando pela câmara fria e veja o que está acabando de qualquer lugar.</p></div>
+      <div class="func"><div class="i">📱</div><h3>Android e iPhone</h3><p>O mesmo login funciona no app, no tablet e no navegador do computador. Tudo sincronizado.</p></div>
+    </div>
+    <div class="lojas centro">
+        <a class="loja" href="https://apps.apple.com/br/app/minha-f%C3%A1brica-pro/id6830848707" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.7.9-.8 0-2-.9-3.2-.9-1.7 0-3.2 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-1-2.4-3.6zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg><span><small>Baixar na</small>App Store</span></a>
+        <a class="loja" href="https://play.google.com/store/apps/details?id=com.jpbrugnara.saidafabrica" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.6-9.7-9.6-9.7zm10.6 10.7 2.9 2.9-11.4 6.5 8.5-9.4zm0-2L5.7 1.6 17.1 8.1l-2.9 2.9zm4.1-2.2 3.2 1.8c.9.5.9 1.4 0 1.9l-3.2 1.8-3.1-3.1 3.1-2.4z"/></svg><span><small>Disponível no</small>Google Play</span></a>
+      </div>
   </div>
 </section>
 
@@ -269,6 +300,11 @@ footer a{color:var(--texto2)}
       <a class="btn btn-p" href="https://minha-fabrica.expo.app/cadastro">Começar o teste grátis</a>
       <a class="btn btn-s" href="https://minha-fabrica.expo.app/login">Já sou cliente</a>
     </div>
+    <div class="lojas centro">
+        <a class="loja" href="https://apps.apple.com/br/app/minha-f%C3%A1brica-pro/id6830848707" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.7.9-.8 0-2-.9-3.2-.9-1.7 0-3.2 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-1-2.4-3.6zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg><span><small>Baixar na</small>App Store</span></a>
+        <a class="loja" href="https://play.google.com/store/apps/details?id=com.jpbrugnara.saidafabrica" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.6-9.7-9.6-9.7zm10.6 10.7 2.9 2.9-11.4 6.5 8.5-9.4zm0-2L5.7 1.6 17.1 8.1l-2.9 2.9zm4.1-2.2 3.2 1.8c.9.5.9 1.4 0 1.9l-3.2 1.8-3.1-3.1 3.1-2.4z"/></svg><span><small>Disponível no</small>Google Play</span></a>
+      </div>
+
   </div>
 </section>
 </main>
