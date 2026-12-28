@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como instalar o programa de etiquetas – Minha Fábrica Pro</title>
+<meta name="description" content="Passo a passo com fotos para instalar o programa de etiquetas no computador da impressora e conectar ao Minha Fábrica Pro.">
+<meta name="theme-color" content="#B5462C">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/logo-512.png">
+<style>
+:root{
+  --marca:#B5462C; --marca-escura:#8F3420; --marca-clara:#F6E4DC;
+  --fundo:#FBF7F4; --card:#FFFFFF; --texto:#2A1F1B; --texto2:#6B5B54; --linha:#EADFD8;
+  --ok:#2E7D4F;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--fundo);color:var(--texto);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+.c{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(32px,5.4vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3.6vw,36px);font-weight:800}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 1em}
+.sub{color:var(--texto2)}
+section{padding:72px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 24px;border-radius:12px;font-weight:700;text-decoration:none;font-size:17px;border:2px solid var(--marca);transition:transform .1s, background .15s}
+.btn:active{transform:scale(.98)}
+.btn-p{background:var(--marca);color:#fff}
+.btn-p:hover{background:var(--marca-escura);border-color:var(--marca-escura)}
+.btn-s{background:transparent;color:var(--marca)}
+.btn-s:hover{background:var(--marca-clara)}
+
+/* topo */
+header{position:sticky;top:0;z-index:10;background:rgba(251,247,244,.92);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--linha)}
+header .c{display:flex;align-items:center;gap:16px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:18px;white-space:nowrap}
+.logo img{width:34px;height:34px;border-radius:9px}
+.logo b{color:var(--marca)}
+nav{margin-left:auto;display:flex;gap:22px;align-items:center}
+nav a{text-decoration:none;color:var(--texto2);font-weight:600;font-size:15px}
+nav a:hover{color:var(--texto)}
+nav .btn{padding:9px 16px;font-size:15px}
+@media (max-width:760px){nav a.l{display:none}}
+
+
+footer{padding:36px 0;font-size:14px;color:var(--texto2);border-top:1px solid var(--linha);background:var(--card)}
+footer .c{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+footer a{color:var(--texto2)}
+.zap{position:fixed;right:18px;bottom:18px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.zap svg{width:32px;height:32px;fill:#fff}
+main .c{max-width:860px}
+.topo{padding:48px 0 8px}
+.antes{background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:20px 24px;margin:24px 0 8px}
+.antes ul{margin:8px 0 0;padding-left:20px}
+.antes li{margin:4px 0}
+.passo{padding:36px 0;border-bottom:1px dashed var(--linha)}
+.passo:last-of-type{border-bottom:0}
+.passo h2{display:flex;gap:14px;align-items:center;font-size:clamp(22px,3vw,28px)}
+.num{flex:none;width:42px;height:42px;border-radius:50%;background:var(--marca);color:#fff;display:grid;place-items:center;font-size:20px;font-weight:800}
+.fotos{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start;margin-top:14px}
+.fotos figure{margin:0;flex:1 1 300px}
+.fotos figure.cel{flex:0 1 300px}
+.fotos figure.lar{flex:1 1 100%}
+.fotos img{border-radius:10px;box-shadow:0 10px 28px rgba(60,30,20,.16);border:1px solid var(--linha);background:#fff}
+figcaption{font-size:14px;color:var(--texto2);margin-top:8px}
+.dica{background:var(--marca-clara);border-radius:12px;padding:12px 16px;font-size:15px;margin-top:14px}
+.ok{background:#E6F4EC;border-radius:12px;padding:12px 16px;font-size:15px;margin-top:14px}
+details{background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:14px 18px;margin:10px 0}
+summary{font-weight:700;cursor:pointer}
+details p{margin:10px 0 0}
+kbd{background:#fff;border:1px solid #ccc;border-bottom-width:2px;border-radius:5px;padding:0 6px;font:600 14px system-ui}
+</style>
+</head>
+<body>
+<header>
+  <div class="c">
+    <a class="logo" href="./"><img src="img/logo.svg" alt=""> Minha Fábrica <b>Pro</b></a>
+    <nav>
+      <a class="l" href="./">Início</a>
+      <a class="btn btn-s" href="https://minha-fabrica.expo.app/login">Entrar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="c">
+  <section class="topo" style="padding-bottom:0">
+    <h1 style="font-size:clamp(30px,4.6vw,44px)">Como instalar o programa de etiquetas</h1>
+    <p class="sub" style="font-size:19px">O programa fica no computador ligado à impressora de etiquetas. Depois de instalado, qualquer celular da equipe manda imprimir. Leva uns 5 minutos e é feito uma vez só.</p>
+    <div class="antes">
+      <b>Antes de começar, tenha em mãos:</b>
+      <ul>
+        <li>Um computador com <b>Windows 10 ou 11</b>, ligado à internet;</li>
+        <li>A <b>impressora de etiquetas</b> ligada nele pelo cabo USB, já instalada no Windows (ela precisa aparecer em Configurações → Impressoras);</li>
+        <li>O <b>app aberto</b> no celular (ou em outra aba do navegador), entrando como <b>administrador</b>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="passo">
+    <h2><span class="num">1</span> Abra a tela "Computador da impressora" no app</h2>
+    <p>Na tela inicial do app, em <b>Impressão</b>, toque em <b>Computador da impressora</b>.</p>
+    <div class="fotos">
+      <figure class="cel"><img src="img/ajuda/app-atalho.webp" alt="Tela inicial do app com o atalho Computador da impressora" loading="lazy"><figcaption>O atalho fica junto de "Etiquetas".</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="passo">
+    <h2><span class="num">2</span> Baixe o instalador no computador da impressora</h2>
+    <p>No computador da impressora, clique no botão abaixo. Se estiver com o app no celular, toque em <b>Enviar o link para o computador</b> e abra o link lá.</p>
+    <p><a class="btn btn-p" href="https://minha-fabrica.expo.app/instalador/Instalar-MinhaFabricaPro.exe">Baixar instalador (Windows)</a></p>
+    <div class="fotos">
+      <figure class="cel"><img src="img/ajuda/app-baixar.webp" alt="Tela Computador da impressora com o botão Baixar instalador" loading="lazy"><figcaption>O mesmo botão aparece no app, quando aberto no navegador do computador.</figcaption></figure>
+    </div>
+    <p style="margin-top:14px">Quando terminar de baixar, abra o arquivo <b>Instalar-MinhaFabricaPro.exe</b> (na pasta <b>Downloads</b> ou clicando nele na barra do navegador).</p>
+  </section>
+
+  <section class="passo">
+    <h2><span class="num">3</span> Se aparecer a tela azul do Windows</h2>
+    <p>Como o programa é novo, o Windows pode mostrar o aviso <b>"O Windows protegeu o computador"</b>. É normal. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</p>
+    <div class="fotos">
+      <figure><img src="img/ajuda/win-ss1.webp" alt="Aviso do Windows com o link Mais informações destacado" loading="lazy"><figcaption>Clique em "Mais informações"...</figcaption></figure>
+      <figure><img src="img/ajuda/win-ss2.webp" alt="Aviso do Windows com o botão Executar assim mesmo destacado" loading="lazy"><figcaption>... e depois em "Executar assim mesmo".</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="passo">
+    <h2><span class="num">4</span> Clique em Instalar</h2>
+    <p>Não precisa escolher pasta nem ser administrador do computador. O programa instala sozinho.</p>
+    <div class="fotos">
+      <figure class="lar"><img src="img/ajuda/win-bv.webp" alt="Janela de instalação com o botão Instalar" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="passo">
+    <h2><span class="num">5</span> Gere o código no app e digite no computador</h2>
+    <p>Vai abrir uma janela preta pedindo o <b>código de conexão</b>. No app, toque em <b>Gerar código</b>, digite os 6 números na janela preta e aperte <kbd>Enter</kbd>.</p>
+    <div class="fotos">
+      <figure class="lar"><img src="img/ajuda/win-c1.webp" alt="Janela do programa pedindo o código de conexão" loading="lazy"><figcaption>Aparece "Conectado à empresa" com o nome da sua empresa.</figcaption></figure>
+      <figure class="cel"><img src="img/ajuda/app-codigo.webp" alt="App mostrando o código de 6 números" loading="lazy"><figcaption>O código vale por 10 minutos. Se vencer, gere outro.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="passo">
+    <h2><span class="num">6</span> Escolha a impressora e a linguagem</h2>
+    <p>O programa lista as impressoras do computador. Digite o <b>número da impressora de etiquetas</b> e aperte <kbd>Enter</kbd>. O número entre colchetes, como <b>[3]</b>, é a sugestão: se estiver certo, é só apertar <kbd>Enter</kbd>.</p>
+    <p>Depois escolha a <b>linguagem</b> da impressora. O programa já sugere a certa para os modelos mais comuns:</p>
+    <ul>
+      <li><b>1) EPL</b>: Zebra TLP 2844 e LP 2844;</li>
+      <li><b>2) ZPL</b>: Zebra ZD220, ZD230, GC420, GK420 e Elgin L42 Pro;</li>
+      <li><b>3) DPL</b>: Datamax.</li>
+    </ul>
+    <div class="fotos">
+      <figure class="lar"><img src="img/ajuda/win-c2.webp" alt="Programa listando as impressoras e as linguagens" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="passo">
+    <h2><span class="num">7</span> Escolha o tamanho da etiqueta</h2>
+    <p>Digite o número do tamanho do rolo que está na impressora (largura x altura, em milímetros). Se só tiver uma impressora de etiquetas, responda <b>1) Não</b> na pergunta seguinte.</p>
+    <p>No fim, a impressora solta uma <b>etiqueta de teste</b>. Aperte qualquer tecla para fechar a janela.</p>
+    <div class="fotos">
+      <figure class="lar"><img src="img/ajuda/win-c3.webp" alt="Programa com a lista de tamanhos de etiqueta e a mensagem Pronto" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="passo">
+    <h2><span class="num">8</span> Pronto!</h2>
+    <p>Clique em <b>Concluir</b>. O programa fica rodando escondido e liga sozinho junto com o Windows. Não precisa abrir nada no dia a dia: é só deixar o computador ligado.</p>
+    <div class="fotos">
+      <figure class="lar"><img src="img/ajuda/win-fim.webp" alt="Janela final da instalação" loading="lazy"></figure>
+      <figure class="cel"><img src="img/ajuda/app-conectado.webp" alt="App mostrando o computador conectado e a impressora" loading="lazy"><figcaption>No app aparece o computador conectado, com a impressora.</figcaption></figure>
+    </div>
+    <div class="ok">✓ Agora abra <b>Etiquetas</b> no app, escolha um produto e toque em imprimir. A etiqueta sai na impressora em poucos segundos.</div>
+  </section>
+
+  <section style="padding-top:24px">
+    <h2>Problemas comuns</h2>
+    <details><summary>A impressora não aparece na lista</summary><p>A impressora precisa estar instalada no Windows antes. Ligue o cabo USB, instale o driver do fabricante (no site da Zebra, Elgin, Argox ou Datamax) e confira se ela aparece em Configurações → Impressoras. Depois abra o menu Iniciar → <b>Configurar impressora de etiquetas</b>.</p></details>
+    <details><summary>"Código errado ou vencido"</summary><p>O código vale 10 minutos e só pode ser usado uma vez. Toque em Gerar código de novo no app e digite o novo número.</p></details>
+    <details><summary>A etiqueta sai em branco, cortada ou torta</summary><p>Confira o tamanho escolhido e a linguagem. Para mudar, abra o menu Iniciar → <b>Configurar impressora de etiquetas</b> e responda de novo. Se a etiqueta sair em branco numa impressora com ribbon, confira se o ribbon está com o lado da tinta virado para a etiqueta.</p></details>
+    <details><summary>No app aparece "computador sem contato"</summary><p>O computador da impressora está desligado, sem internet ou o programa parou. Confira a internet e reinicie o computador: o programa volta sozinho e imprime o que estava na fila.</p></details>
+    <details><summary>Quero trocar a impressora ou o tamanho da etiqueta</summary><p>No computador, abra o menu Iniciar → <b>Minha Fábrica Pro</b> → <b>Configurar impressora de etiquetas</b>. Escolha "Manter a conexão" e depois a nova impressora ou o novo tamanho.</p></details>
+    <details><summary>Meu computador é Windows 7</summary><p>O instalador funciona no Windows 10 e 11. Para Windows 7 existe uma versão especial: fale com a gente pelo WhatsApp que ajudamos a instalar.</p></details>
+    <p style="margin-top:24px">Travou em algum passo? <a class="js-teste" href="#"><b>Fale com a gente no WhatsApp</b></a> que ajudamos a instalar.</p>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="c">
+    <div>© <span id="ano">2026</span> Minha Fábrica Pro</div>
+    <div style="display:flex;gap:18px;flex-wrap:wrap">
+      <a href="https://minha-fabrica.expo.app/privacidade">Privacidade</a>
+      <a href="https://minha-fabrica.expo.app/suporte">Suporte</a>
+      <a href="https://minha-fabrica.expo.app/instalador/Instalar-MinhaFabricaPro.exe" title="Para clientes: instala no computador da impressora (Windows 10 ou 11)">Programa de etiquetas (Windows)</a>
+      <a class="js-email" href="#">E-mail</a>
+    </div>
+  </div>
+</footer>
+
+<a class="zap js-teste" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5l-.4-.3z"/></svg></a>
+
+<script>
+var WHATSAPP = '5531984844444';
+var link = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent('Olá! Preciso de ajuda para instalar o programa de etiquetas do Minha Fábrica Pro.');
+document.querySelectorAll('.js-teste').forEach(function (a) { a.href = link; a.target = '_blank'; a.rel = 'noopener'; });
+document.querySelectorAll('.js-email').forEach(function (a) { a.href = 'mailto:jpbrugnara@gmail.com'; });
+document.getElementById('ano').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
